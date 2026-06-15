@@ -1,0 +1,16 @@
+services:
+  documind:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    volumes:
+      - documind_data:/app/storage
+    environment:
+      - DATABASE_URL=sqlite:////app/storage/documind.db
+
+volumes:
+  documind_data:

@@ -1,0 +1,32 @@
+[
+  {
+    "question": "How many days of annual leave do full-time employees get?",
+    "expected_answer": "Full-time employees are entitled to 24 days of paid annual leave per calendar year.",
+    "expected_filename": "leave_policy.txt"
+  },
+  {
+    "question": "How long is maternity leave?",
+    "expected_answer": "Maternity leave is 26 weeks of fully paid leave.",
+    "expected_filename": "leave_policy.txt"
+  },
+  {
+    "question": "How often must passwords be rotated?",
+    "expected_answer": "Passwords must be rotated every 90 days.",
+    "expected_filename": "it_security_policy.txt"
+  },
+  {
+    "question": "What is the deadline for reporting a lost laptop?",
+    "expected_answer": "Lost or stolen devices must be reported to the IT helpdesk within 4 hours of discovery.",
+    "expected_filename": "it_security_policy.txt"
+  },
+  {
+    "question": "How quickly must security incidents be reported?",
+    "expected_answer": "Security incidents must be reported within 1 hour of detection.",
+    "expected_filename": "it_security_policy.txt"
+  },
+  {
+    "question": "Can sick leave be carried forward to next year?",
+    "expected_answer": "Sick leave cannot be carried forward or encashed.",
+    "expected_filename": "leave_policy.txt"
+  }
+]
